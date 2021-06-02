@@ -4,9 +4,13 @@ Greetings dear developers!
 
 This wiki contains everything you need to know about this web application project.
 
+***
+
 ### What is BucketCrab ?
 
 BuckerCrab is a self project or learning activity management web application. It is designed specifically for developers who want to track their self projects or any online learning activity. It provides them a dashboard where they can measure their productivity as well as reach their goals efficiently.
+
+***
 
 ### Why do I need BucketCrab ?
 
