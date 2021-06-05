@@ -1,5 +1,7 @@
 # Welcome to Bucket Crab Wiki
 
+![Header Image](https://github.com/mohit4/BucketCrab/blob/main/bucketcrab.png)
+
 Greetings dear developers!
 
 This wiki contains everything you need to know about this web application project.
